@@ -129,7 +129,7 @@ $SRC_DIR
 #### NetCDF + HDF5 (required to use .nc and .g files)
 HDF5 needs to be installed before NetCDF.
 
-#####HDF5 instructions:
+**HDF5 instructions:**
 
  1.) Get HDF5 source code at https://www.hdfgroup.org/downloads/hdf5/source-code/ , but be
 **SURE** to get the **NON-CMake** version ending in .tar.gz as the .zip has wrong line endings (which will break your build).
@@ -153,7 +153,7 @@ CC=$MPI_DIR/bin/mpicc ./configure --enable-parallel --prefix=$INSTALL_DIR
 ```
 
 
-#####NetCDF instructions:
+**NetCDF instructions:**
 
  1.) Get source code at https://www.unidata.ucar.edu/downloads/netcdf/
      get .tar.gz file under "NetCDF-C Releases"
