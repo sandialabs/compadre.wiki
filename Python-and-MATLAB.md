@@ -1,4 +1,4 @@
-# Installing the Python interface and/or the Matlab examples which use the Python interface
+### Installing the Python interface and/or the Matlab examples which use the Python interface
 Modifying the build script, for instance "script_you_choose.sh", we change or add the following CMake variables:
 ```
 -D Compadre_USE_PYTHON:BOOL=ON \
