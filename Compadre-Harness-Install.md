@@ -68,6 +68,7 @@ cmake \
 -D Trilinos_ENABLE_Kokkos:BOOL=ON \
 -D Trilinos_ENABLE_KokkosCore:BOOL=ON \
 -D Trilinos_ENABLE_KokkosAlgorithms:BOOL=ON \
+-D Trilinos_ENABLE_KokkosKernels:BOOL=ON \
 -D Kokkos_ENABLE_Serial:BOOL=ON \
 -D Kokkos_ENABLE_OpenMP:BOOL=ON \
 -D Kokkos_ENABLE_Pthread:BOOL=OFF \
