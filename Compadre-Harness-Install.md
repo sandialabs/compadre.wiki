@@ -65,14 +65,6 @@ cmake \
 -D Trilinos_ENABLE_Teuchos:BOOL=ON \
 -D Trilinos_ENABLE_Tpetra:BOOL=ON \
 \
--D Trilinos_ENABLE_Kokkos:BOOL=ON \
--D Trilinos_ENABLE_KokkosCore:BOOL=ON \
--D Trilinos_ENABLE_KokkosAlgorithms:BOOL=ON \
--D Trilinos_ENABLE_KokkosKernels:BOOL=ON \
--D Kokkos_ENABLE_Serial:BOOL=ON \
--D Kokkos_ENABLE_OpenMP:BOOL=ON \
--D Kokkos_ENABLE_Pthread:BOOL=OFF \
-\
 -D Trilinos_ENABLE_Zoltan2:BOOL=ON \
 -D Zoltan2_ENABLE_Experimental:BOOL=ON\
 -D Zoltan2_ENABLE_TESTS:BOOL=ON \
@@ -113,9 +105,34 @@ cmake \
 -D Tpetra_INST_SERIAL:BOOL=ON \
 -D Tpetra_ENABLE_DEPRECATED_CODE=OFF \
 \
+-D Trilinos_ENABLE_Kokkos:BOOL=ON \
+-D Trilinos_ENABLE_KokkosCore:BOOL=ON \
+-D Trilinos_ENABLE_KokkosAlgorithms:BOOL=ON \
+-D Trilinos_ENABLE_KokkosKernels:BOOL=ON \
+\
+-D Kokkos_ENABLE_SERIAL:BOOL=ON \
+-D Kokkos_ENABLE_OPENMP:BOOL=ON \
+-D Kokkos_ENABLE_PTHREAD:BOOL=OFF \
+-D KokkosKernels_TPL_ENABLE_BLAS:BOOL=ON \
+-D KokkosKernels_TPL_ENABLE_LAPACK:BOOL=ON \
 \
 $SRC_DIR
 ```
+
+For TeuchosNumerics, used by Amesos2, you may need to specify
+```
+-D BLAS_LIBRARY_DIRS:STRING=$BLAS \
+-D LAPACK_LIBRARY_DIRS:STRING=$LAPACK \
+```
+where $BLAS and $LAPACK point to a folder containing these libraries.
+
+If there are any linking errors mentioning something like
+```
+../../../epetra/src/libepetra.so.12.17: undefined reference to `dggsvd_'
+```
+then add the CMake variable
+`-D HAVE_dggsvd3_POST=1 \`
+
 
  4.)  After running the above script (configuring), run:
 ```
