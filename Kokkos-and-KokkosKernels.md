@@ -66,7 +66,7 @@ would like. if you do not change it, then kokkos will be installed in /some/path
 
 Differences are:
 
-* The repo is at: git@github.com:kokkos/kokkos-kernels.git
+* The repo is at: https://github.com/kokkos/kokkos-kernels.git
 * You need to specify where you installed Kokkos with `-DKokkos_ROOT:STRING=/some/path/to/kokkos/build/install`
 * Instructions for CMake parameters can be found [HERE](https://github.com/kokkos/kokkos-kernels/wiki/Building)
 * You will provide the KokkosKernel location to the toolkit with<br>
