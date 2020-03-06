@@ -16,7 +16,7 @@ Valid choices for `Kokkos_ARCH_SOMEARCH:BOOL=ON` can be found in [kokkos/BUILD.m
 >> git clone https://github.com/kokkos/kokkos.git
 ```
 
-2.) Build kokkos via:
+2.) Create a build directory for kokkos via:
 ```
 >> cd kokkos
 >> mkdir build
@@ -67,12 +67,14 @@ would like. if you do not change it, then kokkos will be installed in /some/path
 Differences are:
 
 * The repo is at: git@github.com:kokkos/kokkos-kernels.git
-* You need to specify where you installed Kokkos with `-DKokkos_ROOT:STRING=/path/to/kokkos/install`
+* You need to specify where you installed Kokkos with `-DKokkos_ROOT:STRING=/some/path/to/kokkos/build/install`
 * Instructions for CMake parameters can be found [HERE](https://github.com/kokkos/kokkos-kernels/wiki/Building)
+* You will provide the KokkosKernel location to the toolkit with<br>
+  `-DKokkosKernels_PREFIX:STRING=/some/path/to/kokkos-kernels/build/install`
 
 ### or
 ### C.) Getting Kokkos and KokkosKernels from Trilinos
 
-
+Provide the toolkit installation CMake variable `-DTrilinos_PREFIX=/some/path/to/trilinos/install` and be sure that it points to a valid Trilinos installation that at least contains Kokkos and KokkosKernels.
 
 
