@@ -35,5 +35,3 @@ As an example, the build system will search for /some/path/to/some/files/ending/
 
 
 The Matlab examples require at least Matlab version 2017a.
-
-Back to [Installation of Compadre Toolkit](Compadre-Install.md)
