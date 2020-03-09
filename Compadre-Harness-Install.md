@@ -118,13 +118,18 @@ cmake \
 \
 $SRC_DIR
 ```
-
+_BLAS and LAPACK_
 For TeuchosNumerics, used by Amesos2, you may need to specify
 ```
 -D BLAS_LIBRARY_DIRS:STRING=$BLAS \
 -D LAPACK_LIBRARY_DIRS:STRING=$LAPACK \
 ```
 where $BLAS and $LAPACK point to a folder containing these libraries.
+Similarly, for KokkosKernels, you may need to specify
+```
+-D BLAS_ROOT:STRING=$BLAS \
+-D LAPACK_ROOT:STRING=$LAPACK \
+```
 
 If there are any linking errors mentioning something like
 ```
