@@ -1,4 +1,15 @@
 # Changelog
+
+## Changes in version 1.0.3 (changes from 1.0.2)
+- Kokkos Kernels source code now packaged in the toolkit, in addition to Kokkos. Users are still able to provide their own pre-built Kokkos and Kokkos Kernels install by specifying KokkosCore_PREFIX and KokkosKernels_PREFIX in CMake.
+- Configuration options now propagate seamlessly into Kokkos and Kokkos Kernels. For instance, Kokkos_ENABLE_OPENMP can be specified directly (rather than Compadre_USE_OPENMP).
+- All LAPACK, BLAS, MKL, and CUDA linking is found/performed via Kokkos Kernels.
+- Compadre Toolkit can now be configured during "pip install compadre" by adding "--install-option='--cmake-file=/absolute/path/to/some/cmake/file.txt'" where file.txt contains the definition of all needed CMake variables, one per line.
+- Now checks whether solves were successful (previously no check).
+- Added 2D support (edges of 2D triangles) for Raviart-Thomas and Nedelec type sampling functionals.
+- Added 2D support for cell-averaged sampling functionals.
+- 'problem type'={'standard','manifold'} and 'dense solver type'={'LU','QR','SVD'} can now be specified for GMLS problems.
+
 ## Changes in version 1.0.2 (changes from 1.0.1)
 - Kokkos source code now packaged in the toolkit, which is automatically configured and built. Users are still able to provide their own pre-built Kokkos install by specifying KokkosCore_PREFIX in CMake.
 - Added support for additional evaluation sites, which are sites that a polynomial reconstruction is to be evaluated, but is not the target site about which the polynomial reconstruction was made.
