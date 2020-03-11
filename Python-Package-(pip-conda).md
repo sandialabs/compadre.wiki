@@ -1,3 +1,5 @@
+# pip 
+
 A subset of Compadre Toolkit functionality is available as a Python module, hosted on [pypi](https://pypi.org/project/compadre/).
 
 It may be as simply as calling:
@@ -29,3 +31,14 @@ It is a good idea to specify the python that you are hoping for pip to install t
 ```
 >> python3 -m pip install compadre --install-option="--cmake-file=/some/absolute/path/to/example_cmake.txt" -v
 ```
+# conda
+
+If you are using [Anaconda](https://www.anaconda.com/distribution/), the Compadre toolkit exists as a package ("compadre") which can be installed using:
+```
+>> conda install -n your_environment_name -c pkuberry compadre
+```
+The `-c pkuberry` defines the channel on which the package is hosted.
+
+Users will not have the ability to change CMake options that were used to build the toolkit in this way, but may find that it is easier to get going with this package. 
+
+Currently, only linux-64 versions of the package are available.
