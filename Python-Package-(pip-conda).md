@@ -1,10 +1,10 @@
 # pip 
 
-A subset of Compadre Toolkit functionality is available as a Python module, hosted on [pypi](https://pypi.org/project/compadre/).
+A subset of Compadre Toolkit functionality is available as a Python module, hosted on [pypi](https://pypi.org/project/pycompadre/).
 
 It may be as simply as calling:
 ```
->> pip install compadre
+>> pip install pycompadre
 ```
 A `-v` option (verbosity) can be added to the previous call if the user wants to see the progress of the installation.
 
@@ -24,18 +24,18 @@ CUDA_ROOT=/some/path/to/cuda
 ```
 This file can then be used to configure the python package via:
 ```
->> pip install compadre --install-option="--cmake-file=/some/absolute/path/to/example_cmake.txt" -v
+>> CMAKE_CONFIG_FILE=example_cmake.txt pip install pycompadre --no-binary pycompadre -v
 ```
 
 It is a good idea to specify the python that you are hoping for pip to install the package to, i.e.:
 ```
->> python3 -m pip install compadre --install-option="--cmake-file=/some/absolute/path/to/example_cmake.txt" -v
+>> CMAKE_CONFIG_FILE=example_cmake.txt python3 -m pip install pycompadre --no-binary pycompadre -v
 ```
 # conda
 
-If you are using [Anaconda](https://www.anaconda.com/distribution/), the Compadre toolkit exists as a package ("compadre") which can be installed using:
+If you are using [Anaconda](https://www.anaconda.com/distribution/), the Compadre toolkit exists as a package ("pycompadre") which can be installed using:
 ```
->> conda install -n your_environment_name -c pkuberry compadre
+>> conda install -n your_environment_name -c pkuberry pycompadre
 ```
 The `-c pkuberry` defines the channel on which the package is hosted.
 
