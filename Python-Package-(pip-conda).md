@@ -99,3 +99,12 @@ The `-c pkuberry` defines the channel on which the package is hosted.
 Users will not have the ability to change CMake options that were used to build the toolkit in this way, but may find that it is easier to get going with this package. 
 
 No guarantee is made as to the availability of pre-built distributions on conda. Also, even if you are using conda, you can still follow instructions for installing using pip if a binary is not available for your platform/Python version combination.
+
+# Documentation for pycompadre
+Most functions that exist in pycompadre are wrapped C++ functions from Compadre. So the [C++ documentation](https://snlcomputation.github.io/compadre/index.html) is a good place to check. Also, you can type:
+```
+python
+>> import pycompadre
+>> help(pycompadre)
+```
+to see the Python module documentation.
