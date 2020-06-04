@@ -2,6 +2,7 @@
 * [Documentation](Documentation)
 * [Citing Compadre](Citation)
 * [Team](Team)
+* [Changelog](Changelog)
 
 ### Compadre Toolkit
 * [Building stand-alone](Building-Compadre)
