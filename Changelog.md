@@ -1,5 +1,13 @@
 # Changelog
 
+## Changes in version 1.1.0 (changes from 1.0.3)
+- Fix to batches when calling generateAlphas(). Now accepts two arguments, (# of batches, and bool keep_coefficients). Bug for certain size batches has been fixed.
+- Divergence-free basis added in a way that supports evaluation at locations other than just target sites, and arbitrary polynomial order.
+- Python module for Compadre renamed from 'compadre' to 'pycompadre'.
+- pycompadre now based on pybind11 rather than SWIG.
+- Compadre is now integrated into Trilinos.
+- Updates in Changelog will now be given at the version minor increment.
+
 ## Changes in version 1.0.3 (changes from 1.0.2)
 - Kokkos Kernels source code now packaged in the toolkit, in addition to Kokkos. Users are still able to provide their own pre-built Kokkos and Kokkos Kernels install by specifying KokkosCore_PREFIX and KokkosKernels_PREFIX in CMake.
 - Configuration options now propagate seamlessly into Kokkos and Kokkos Kernels. For instance, Kokkos_ENABLE_OPENMP can be specified directly (rather than Compadre_USE_OPENMP).
