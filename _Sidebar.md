@@ -2,6 +2,8 @@
 * [Building](Building-Compadre)
 * [Kokkos and KokkosKernels](Kokkos-and-KokkosKernels)
 * [Performance](Performance)
-* [Python Interface and Matlab examples](Python-and-Matlab)
-* [pip/conda install](Python-Package-(pip-conda))
 * [Importing into Eclipse](Eclipse)
+
+### PyCompadre
+* [pip/conda install](Python-Package-(pip-conda))
+* [source install](Installing-from-source)
