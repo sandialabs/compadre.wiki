@@ -41,11 +41,10 @@
   >> ctest
 ```
 
-  5.) Build doxygen documentation for the project by executing
-
+  5.) Build doxygen documentation for the project by first entering the directory `[REPO-ROOT]/doc` and then running
 ```
-  >> make Doxygen
-  >> [your favorite internet browser executable] doc/output/html/index.html
+  >> ./build_docs
+  >> [your favorite internet browser executable] ./html/index.html
 ```
 
    
