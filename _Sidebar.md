@@ -1,3 +1,8 @@
+### Information
+* [Documentation](Documentation)
+* [Citing Software](Citation)
+* [Team](Team)
+
 ### Compadre Toolkit
 * [Building stand-alone](Building-Compadre)
 * [Building in Trilinos](Building-in-Trilinos)
