@@ -1,4 +1,4 @@
-To cite Compadre, please use one of the following bibliography entries.
+If you write a paper using results obtained with the help of Compadre software, please cite the following reference:
 
 ```
 @software{Compadre,
