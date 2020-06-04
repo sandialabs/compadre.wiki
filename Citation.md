@@ -18,7 +18,7 @@ To cite Compadre, please use one of the following bibliography entries.
 or
 
 ```
-@misc{ DOECompadre,
+@misc{DOECompadre,
   title = {Compadre Toolkit},
   author = {Kuberry, Paul A. and Bosler, Peter A. and Trask, Nathaniel A.},
   url = {https://doi.org/10.11578/dc.20190411.1},
