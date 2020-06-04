@@ -1,5 +1,29 @@
-### Installing the Python interface and/or the Matlab examples which use the Python interface
-Modifying the build script, for instance "script_you_choose.sh", we change or add the following CMake variables:
+# Installing pycompadre from source
+
+## Using pip locally
+After cloning the repo, run
+```
+>> pip install . -v
+``` 
+or, if you wish to be more specific about which Python you are installing into,
+```
+>> python3 -m pip install . -v
+``` 
+
+Similar to instructions for [adding non-standard CMake arguments](Python-Package-(pip-conda)#non-standard-cmake-arguments), you can run
+```
+>> CMAKE_CONFIG_FILE=example_file.txt pip install . -v
+``` 
+or, if you wish to be more specific about which Python you are installing into,
+```
+>> CMAKE_CONFIG_FILE=example_file.txt python3 -m pip install . -v
+``` 
+Note: It is always possible to do `python setup.py install` but this really isn't recommended because it won't keep track of installed files, so uninstalling will have to be done manually by locating files and removing them.
+
+## Building with CMake
+After following instructions for [building the Compadre Toolkit](https://github.com/SNLComputation/compadre/wiki/Building-Compadre), we just modify the script used by one line:
+
+For instance, in "script_you_choose.sh", we change or add the following CMake variables:
 ```
 -D Compadre_USE_PYTHON:BOOL=ON \
 ```
@@ -20,18 +44,4 @@ Otherwise, `which python` will be called and whatever is returned will be used.
 
 
 **Notes:**
-
-Numpy header files are needed in order to build the interface to Python. The PYTHON_EXECUTABLE that you set will be used to attempt to **automatically determine** the location of these files. However, it is possible that this search will fail, in which case y
-ou will need to provide the additional CMake variable:
-
-```
--D Numpy_INCLUDE_DIRS:PATH='path/to/your/numpy/' \
-``` 
-As an example, the build system will search for /some/path/to/some/files/ending/in/numpy/arrayobject.h and chop off the ending numpy/arrayobject.h, so in this example you would set the variable to:
-```
--D Numpy_INCLUDE_DIRS:PATH='/some/path/to/some/files/ending/in/' \
-``` 
-
-
-
 The Matlab examples require at least Matlab version 2017a.
