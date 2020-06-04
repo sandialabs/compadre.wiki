@@ -1,6 +1,6 @@
 ### Information
 * [Documentation](Documentation)
-* [Citing Software](Citation)
+* [Citing Compadre](Citation)
 * [Team](Team)
 
 ### Compadre Toolkit
