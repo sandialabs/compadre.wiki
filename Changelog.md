@@ -1,5 +1,13 @@
 # Changelog
 
+## Changes in version 1.2.0 (changes from 1.1.0)
+- Modified GMLS class to support the new NeighborsLists class
+- Switched NeighborLists and alphas storage from the assumption of equal number of neighbors per target site to an offset type indexing similar to a compressed row storage. Significant memory savings for non-uniform point clouds.
+- Added Python nose test to `examples` folder
+- Assertions for checking neighborhood sizes in GMLS
+- Added WeightingFunctionType::CubicSpline
+
+
 ## Changes in version 1.1.0 (changes from 1.0.3)
 - Fix to batches when calling generateAlphas(). Now accepts two arguments, (# of batches, and bool keep_coefficients). Bug for certain size batches has been fixed.
 - Divergence-free basis added in a way that supports evaluation at locations other than just target sites, and arbitrary polynomial order.
