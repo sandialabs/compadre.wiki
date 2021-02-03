@@ -1,5 +1,20 @@
 # Changelog
 
+## Changes in version 1.3.0 (changes from 1.2.0)
+- Replaced QR, SVD, and LU with QR+Pivoting algorithm:
+    - Removes reliance on LAPACK, CUBLAS, and DNSOLVER
+    - Refactored RHS storage space for when QR or SVD are specified as DenseSolverType to only store 1D array (diagonal of RHS which was diagonal matrix to begin with). Huge memory savings here. Also, computational savings as well since U'T * B in algorithm is actual just a scaling of U rather than a matrix-matrix multiply
+    - For LU case, full RHS matrix is still stored
+    - Reliance on Kokkos + KokkosKernels 3.3+ in order to get rectangular QR+Pivoting solutions going forward
+    - As a result of Kokkos version requirement, requires Trilinos version that will require C++14 support
+    - If building toolkit in a way that builds Kokkos+KokkosKernels for the user, still using an older version (with rectangular QR+Pivoting support) that only requires C++11. If in the past Compadre built Kokkos+KokkosKernels for you, then you still only require C++11
+- Fix of variable type (int was temporarily storing a long unsigned value)
+- Fixed bug for case with no target sites specified (now does nothing)
+- Various fixes to NeighborLists class use
+- In pycompadre, added access to setTangentBundle, getTangentBundle, setReferenceOutwardNormalDirection, getReferenceOutwardNormalDirection, and NeighborLists class
+- Adding sampling functional specification to ApplyStencil function in pycompadre
+- Added ApplyStencilSingleTarget for scenario where there is always one target site in order to prevent allocation of memory from heap and extra interior loops where the is only a double value returned
+
 ## Changes in version 1.2.0 (changes from 1.1.0)
 - Modified GMLS class to support the new NeighborsLists class
 - Switched NeighborLists and alphas storage from the assumption of equal number of neighbors per target site to an offset type indexing similar to a compressed row storage. Significant memory savings for non-uniform point clouds.
