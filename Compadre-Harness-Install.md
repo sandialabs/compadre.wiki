@@ -33,6 +33,9 @@
 ```
  3.) then run this script (with your changes to `SRC_DIR`, `MPI_DIR`, and `INSTALL_DIR`):
 
+
+Linux with OpenMP:
+
 ```
 #!/bin/bash
 
@@ -51,7 +54,7 @@ cmake \
 -D CMAKE_BUILD_TYPE:STRING=RELEASE \
 -D BUILD_SHARED_LIBS:BOOL=ON \
 -D CMAKE_MACOSX_RPATH:BOOL=ON \
--D CMAKE_INSTALL_NAME_DIR:PATH=$INSTALL_DIR/lib \
+-D CMAKE_INSTALL_NAME_DIR:PATH=$INSTALL_DIR \
 -D CMAKE_VERBOSE_MAKEFILE:BOOL=OFF \
 \
 -D TPL_ENABLE_MPI:BOOL=ON \
@@ -136,6 +139,90 @@ If there are any linking errors mentioning something like
 then add the CMake variable
 `-D HAVE_dggsvd3_POST=1 \`
 
+
+mac with Pthread:
+
+```
+#!/bin/bash
+
+SRC_DIR=/your/Trilinos-source
+BUILD_DIR=$SRC_DIR/build
+INSTALL_DIR=/your/Trilinos-install
+MPI_DIR=/your/mpi-base-dir
+
+rm -rf CMakeFiles/ CMakeCache.txt
+
+cmake \
+-Wno-dev \
+-D CMAKE_C_COMPILER:FILEPATH=$MPI_DIR/bin/mpicc \
+-D CMAKE_CXX_COMPILER:FILEPATH=$MPI_DIR/bin/mpic++ \
+-D CMAKE_FORTRAN_COMPILER:FILEPATH=gfortran \
+-D Trilinos_ENABLE_DEBUG=OFF \
+-D CMAKE_INSTALL_PREFIX:PATH=$INSTALL_DIR \
+-D CMAKE_BUILD_TYPE:STRING=RELEASE \
+-D BUILD_SHARED_LIBS:BOOL=ON \
+-D CMAKE_MACOSX_RPATH:BOOL=ON \
+-D CMAKE_INSTALL_NAME_DIR:PATH=$INSTALL_DIR/lib \
+-D CMAKE_VERBOSE_MAKEFILE:BOOL=OFF \
+\
+-D TPL_ENABLE_MPI:BOOL=ON \
+-D Trilinos_ENABLE_OpenMP:BOOL=OFF \
+-D TPL_ENABLE_PTHREAD:BOOL=ON \
+\
+-D Trilinos_ENABLE_Kokkos:BOOL=ON \
+-D Trilinos_ENABLE_KokkosCore:BOOL=ON \
+-D Trilinos_ENABLE_KokkosAlgorithms:BOOL=ON \
+-D Kokkos_ENABLE_SERIAL:BOOL=ON \
+-D Kokkos_ENABLE_OPENMP:BOOL=OFF \
+-D Kokkos_ENABLE_PTHREAD:BOOL=ON \
+\
+\
+-D Trilinos_DISABLE_ENABLED_FORWARD_DEP_PACKAGES=ON \
+-D Trilinos_ENABLE_ALL_PACKAGES:BOOL=OFF \
+-D Trilinos_ENABLE_ALL_OPTIONAL_PACKAGES:BOOL=OFF \
+\
+-D Trilinos_ENABLE_Teuchos:BOOL=ON \
+-D Teuchos_ENABLE_LONG_LONG_INT:BOOL=ON \
+\
+-D Trilinos_ENABLE_Tpetra:BOOL=ON \
+\
+-D Trilinos_ENABLE_Intrepid:BOOL=ON \
+-D Trilinos_ENABLE_Shards:BOOL=ON \
+-D Trilinos_ENABLE_Zoltan2:BOOL=ON \
+-D Zoltan2_ENABLE_Experimental:BOOL=ON\
+-D Zoltan2_ENABLE_TESTS:BOOL=ON \
+\
+-D Trilinos_ENABLE_Thyra:BOOL=ON \
+-D Thyra_ENABLE_TESTS:BOOL=ON \
+-D Trilinos_ENABLE_Teko:BOOL=ON \
+-D Teko_ENABLE_TESTS:BOOL=ON \
+-D Trilinos_ENABLE_Belos:BOOL=ON \
+-D Belos_ENABLE_TESTS:BOOL=ON \
+-D Trilinos_ENABLE_Ifpack2:BOOL=ON \
+-D Ifpack2_ENABLE_TESTS:BOOL=ON \
+-D Trilinos_ENABLE_Amesos2:BOOL=ON \
+-D Amesos2_ENABLE_LAPACK:BOOL=ON \
+-D Amesos2_ENABLE_Basker:BOOL=ON \
+-D Amesos2_ENABLE_TESTS:BOOL=ON \
+-D Trilinos_ENABLE_EpetraExt:BOOL=ON \
+-D Trilinos_ENABLE_MueLu:BOOL=ON \
+-D MueLu_ENABLE_TESTS:BOOL=OFF \
+-D MueLu_ENABLE_EXAMPLES:STRING=OFF \
+-D Trilinos_ENABLE_Tempus:BOOL=ON \
+\
+-D Trilinos_ENABLE_EXPLICIT_INSTANTIATION:BOOL=ON \
+-D Tpetra_INST_INT_LONG_LONG:BOOL=ON \
+-D Tpetra_INST_DOUBLE:BOOL=ON \
+-D Tpetra_INST_FLOAT:BOOL=OFF \
+-D Tpetra_INST_COMPLEX_FLOAT:BOOL=OFF \
+-D Tpetra_INST_COMPLEX_DOUBLE:BOOL=OFF \
+-D Tpetra_INST_INT_LONG:BOOL=OFF \
+-D Tpetra_INST_INT_UNSIGNED:BOOL=OFF \
+-D Tpetra_INST_SERIAL:BOOL=ON \
+-D Tpetra_INST_PTHREAD:BOOL=ON \
+\
+$SRC_DIR
+```
 
  4.)  After running the above script (configuring), run:
 ```
