@@ -37,7 +37,7 @@ The `@master` in the last example indicates to spack that you want the versions 
 
 **Notes to speed things along:**
 
-If you are on some machine that uses modules, like `module avail [packagename]`, then it is possible to use these modules within spack.
+If you are on some machine that uses modules, like `module avail [packagename]`, then it is possible to use these modules within spack. https://spack.readthedocs.io/en/latest/build_settings.html#external-packages
 
 Here is an example `~/.spack/packages.yaml`:
 
