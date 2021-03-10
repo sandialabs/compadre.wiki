@@ -7,6 +7,7 @@
 ### Compadre Toolkit
 * [Building stand-alone](Building-Compadre)
 * [Building in Trilinos](Building-in-Trilinos)
+* [Building with Spack](Building-with-Spack)
 * [Kokkos and KokkosKernels](Kokkos-and-KokkosKernels)
 * [Performance](Performance)
 * [Importing into Eclipse](Eclipse)
