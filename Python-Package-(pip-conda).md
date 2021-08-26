@@ -26,7 +26,7 @@ Again, if for some reason you really need to change some CMake setting that woul
 
 # Non-standard CMake Arguments
 
-For non-traditional LAPACK, BLAS, MKL, CUDA, CUBLAS, etc... locations, the user will need to specify certain CMake variables to help aid in their location. Additionally, enabling OPENMP, PTHREAD, CUDA, certain architectures, etc, uses the same CMake variables as are used [for the C++ project](https://github.com/SNLComputation/compadre/wiki/Kokkos-and-KokkosKernels).
+For non-traditional LAPACK, BLAS, MKL, CUDA, CUBLAS, etc... locations, the user will need to specify certain CMake variables to help aid in their location. Additionally, enabling OPENMP, PTHREAD, CUDA, certain architectures, etc, uses the same CMake variables as are used [for the C++ project](https://github.com/sandialabs/compadre/wiki/Kokkos-and-KokkosKernels).
 
 The only difference is that the file can be stored anywhere, with CMake variables defined one-per-line.
 As an example, consider `example_cmake.txt` located at `/some/absolute/path/to/example_cmake.txt`.
@@ -87,21 +87,8 @@ or similary:
 >> CMAKE_CONFIG_FILE=example_cmake.txt python3 -m pip install pycompadre --no-binary pycompadre -v
 ```
 
-
-# conda
-
-If you are using [Anaconda](https://www.anaconda.com/distribution/), the Compadre toolkit exists as a package ("pycompadre") which can be installed using:
-```
->> conda install -n your_environment_name -c pkuberry pycompadre
-```
-The `-c pkuberry` defines the channel on which the package is hosted.
-
-Users will not have the ability to change CMake options that were used to build the toolkit in this way, but may find that it is easier to get going with this package. 
-
-No guarantee is made as to the availability of pre-built distributions on conda. Also, even if you are using conda, you can still follow instructions for installing using pip if a binary is not available for your platform/Python version combination.
-
 # Documentation for pycompadre
-Most functions that exist in pycompadre are wrapped C++ functions from Compadre. So the [C++ documentation](https://snlcomputation.github.io/compadre/index.html) is a good place to check. Also, you can type:
+Most functions that exist in pycompadre are wrapped C++ functions from Compadre. So the [C++ documentation](https://sandialabs.github.io/compadre/index.html) is a good place to check. Also, you can type:
 ```
 python
 >> import pycompadre
