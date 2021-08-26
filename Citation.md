@@ -9,7 +9,7 @@ If you write a paper using results obtained with the help of the Compadre Toolki
   month        = jan, 
   year         = 2019,
   doi          = {10.11578/dc.20190411.1},
-  url          = {https://github.com/SNLComputation/compadre}
+  url          = {https://github.com/sandialabs/compadre}
 }
 ```
 
