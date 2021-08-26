@@ -297,10 +297,10 @@ CC=$MPI_DIR/bin/mpicc CPPFLAGS=-I${HDF5_DIR}/include LDFLAGS=-L${HDF5_DIR}/lib \
 
 Now that all of the third party libraries have been installed (HDF5, NetCDF, and Trilinos), it is time to install the Compadre Harness.
 
- 1.) Get the source code at https://github.com/SNLComputation/compadre
+ 1.) Get the source code at https://github.com/sandialabs/compadre
      Clone the repo, then check out the **harness** branch:
 ```
->> git clone https://github.com/SNLComputation/compadre.git
+>> git clone https://github.com/sandialabs/compadre.git
 >> cd compadre
 >> git fetch origin
 >> git checkout -b harness origin/harness
