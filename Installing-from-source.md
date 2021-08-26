@@ -21,7 +21,7 @@ or, if you wish to be more specific about which Python you are installing into,
 Note: It is always possible to do `python setup.py install` but this really isn't recommended because it won't keep track of installed files, so uninstalling will have to be done manually by locating files and removing them.
 
 ## Building with CMake
-After following instructions for [building the Compadre Toolkit](https://github.com/SNLComputation/compadre/wiki/Building-Compadre), we just modify the script used by one line:
+After following instructions for [building the Compadre Toolkit](https://github.com/sandialabs/compadre/wiki/Building-Compadre), we just modify the script used by one line:
 
 For instance, in "script_you_choose.sh", we change or add the following CMake variables:
 ```
