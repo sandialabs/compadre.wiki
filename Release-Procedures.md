@@ -8,3 +8,4 @@ For Developers:
 - Run Github actions workflow to generate/upload sdist of pycompadre
 - Run Github actions workflow to generate/upload wheels of pycompadre
 - Update Spack recipe to indicate new release version
+- Add release to researchgate.net
