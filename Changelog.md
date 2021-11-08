@@ -1,6 +1,7 @@
 # Changelog
 
 ## Changes in version 1.4.0 (changes from 1.3.0)
+- Added .test() to pycompadre package
 - Changed Github organization from github.com/SNLComputation to github.com/sandialabs
 - Added Sphinx documentation for pycompadre (https://sandialabs.github.io/compadre/pycompadre/)
 - Added new weighting kernels Sigmoid and Cosine
@@ -27,7 +28,7 @@
 - Bug fix for initialize flag in KokkosParser
 - Added Compadre_UnitTests.cpp using gtest
 - Added Compadre_USE_MPI as a settable option in CMake
-
+- Added Compadre_COVERAGE CMake variable (default OFF)
 
 ## Changes in version 1.3.0 (changes from 1.2.0)
 - Replaced QR, SVD, and LU with QR+Pivoting algorithm:
