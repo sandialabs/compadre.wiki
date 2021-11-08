@@ -14,3 +14,9 @@ For Developers:
 - Run Github actions workflow to generate/upload wheels of pycompadre
 - Update Spack recipe to indicate new release version
 - Add release to researchgate.net
+  - Add title like:  Compadre Toolkit Version v1.3.0
+  - Copy description from release
+  - Update date
+  - Copy in DOI
+  - Copy REPO link as zenodo link with “/record/“ in name
+  - Mark language as English, C++, Python
