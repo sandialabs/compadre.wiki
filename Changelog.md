@@ -1,5 +1,31 @@
 # Changelog
 
+## Changes in version 1.4.1 (changes from 1.3.0)
+- Changed Github organization from github.com/SNLComputation to github.com/sandialabs
+- Added Sphinx documentation for pycompadre (https://sandialabs.github.io/compadre/pycompadre/)
+- Added new weighting kernels Sigmoid and Cosine
+- Added second parameter to Power weighting kernel and to Sigmoid (making it a Logistic)
+- Added 1D and 2D pycompadre examples
+    - in pycompadre/examples/pycompadre_*.py
+        - *={example_1d, example_2d, kernels}
+- Refactor of GMLS class:
+    - Functors extracted from GMLS class and made standalone
+    - Smaller const data structs passed to standalone functors
+    - Reuse of team policy from functor call to functor call (overhead savings)
+    - Applying coefficients to evaluation of target operations on basis sped up significantly (>4x)
+- Added PointConnections class that contains source and target coordinates as well as neighbor lists
+- Update pybind11 to v2.7
+- Added applyStencilAllTargetsAllAdditionalEvaluationSites for pycompadre
+- Added additional evaluation site option for applyStencilSingleTarget in pycompadre
+- Added computeMinNumNeighbors and getMinNumNeighbors to NeighorLists in pycompadre
+- Added getAlpha and setAdditionalEvaluationSitesData to pycompadre 
+- Bug fix for uninitialized values in thread scratch space
+- Bug fix CUDA
+- Bug fix for initialize flag in KokkosParser
+- Added Compadre_UnitTests.cpp using gtest
+- Added Compadre_USE_MPI as a settable option in CMake
+
+
 ## Changes in version 1.3.0 (changes from 1.2.0)
 - Replaced QR, SVD, and LU with QR+Pivoting algorithm:
     - Removes reliance on LAPACK, CUBLAS, and DNSOLVER
