@@ -1,6 +1,6 @@
 # Changelog
 
-## Changes in version 1.4.1 (changes from 1.3.0)
+## Changes in version 1.4.0 (changes from 1.3.0)
 - Changed Github organization from github.com/SNLComputation to github.com/sandialabs
 - Added Sphinx documentation for pycompadre (https://sandialabs.github.io/compadre/pycompadre/)
 - Added new weighting kernels Sigmoid and Cosine
