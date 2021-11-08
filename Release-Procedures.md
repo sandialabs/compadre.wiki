@@ -3,6 +3,8 @@ For Developers:
 - Create "New Version" on Zenodo.org, but do not publish
 - Use DOI from Zenodo to update wiki and README.md
 - Go to "Code" on Github, then "Releases", then "Draft a New Release"
+- Under option to choose a tag, scroll to bottom and select "+Create a Tag"<br>
+  after entering a new tag name
 - Update release assets to Zenodo and then publish release on Zenodo
 - Run Github actions workflow to generate/upload documentation
 - Run Github actions workflow to generate/upload sdist of pycompadre
