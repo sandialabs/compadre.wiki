@@ -13,6 +13,9 @@
     - Smaller const data structs passed to standalone functors
     - Reuse of team policy from functor call to functor call (overhead savings)
     - Applying coefficients to evaluation of target operations on basis sped up significantly (>4x)
+    - All solution access through GMLS->getAlphas(...) is now accessed through <br>
+      GMLS->getSolutionSetHost()->getAlphas(...) or GMLS->getSolutionSetDevice()->getAlphas(...)
+        - If device!=host, getSolutionSetHost() will cause deep_copy of alphas if not already copied
 - Added PointConnections class that contains source and target coordinates as well as neighbor lists
 - Update pybind11 to v2.7
 - Added applyStencilAllTargetsAllAdditionalEvaluationSites for pycompadre
