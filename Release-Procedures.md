@@ -1,0 +1,7 @@
+- Test on available computing resources
+- Create "New Version" on Zenodo.org, but do not publish
+- Use DOI from Zenodo to update wiki and README.md
+- Go to "Code" on Github, then "Releases", then "Draft a New Release"
+- Run Github actions workflow to generate/upload documentation
+- Run Github actions workflow to generate/upload sdist of pycompadre
+- Run Github actions workflow to generate/upload wheels of pycompadre
