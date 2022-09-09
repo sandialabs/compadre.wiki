@@ -1,5 +1,24 @@
 # Changelog
 
+## Changes in version 1.5.0 (changes from 1.4.1)
+### Minimum requirements
+- C++ 14 or greater compliant compiler
+- Python >= 3 (if setting `Compadre_USE_PYTHON:BOOL=ON`)
+- CMake >= 3.16
+
+### New features
+- Added BernsteinPolynomial basis as ReconstructionSpace option
+- In pycompadre:
+    - ParticleHelper, GMLS, and SamplingFunctional objects are now pickleable
+    - Added get* functionality to GMLS class and NeighborLists class
+    - applyStencil and applyStencilSingleTarget now supports additional evaluation sites
+    - Added Quadrature class
+
+- Cleaned up GMLS class member variables
+
+### Changes to vendored packages
+- Updated Kokkos and Kokkos-Kernels to 3.6.01
+
 ## Changes in version 1.4.1 (changes from 1.3.0)
 - Added .test() to pycompadre package
 - Changed Github organization from github.com/SNLComputation to github.com/sandialabs
