@@ -1,5 +1,19 @@
 # Changelog
 
+
+## Changes in version 1.5.5 (changes from 1.5.0)
+
+### Minimum requirements
+- C++ 14 or greater compliant compiler
+- Python >= 3.6 (if setting `Compadre_USE_PYTHON:BOOL=ON`)
+- CMake >= 3.16
+
+### Updates
+- Updated vendored pybind11 to version 2.9.2
+- Updated vendored Kokkos and Kokkos-Kernels to version 3.7
+- Refactor of KokkosParser class to remove initialize and finalize member functions
+
+
 ## Changes in version 1.5.0 (changes from 1.4.1)
 ### Minimum requirements
 - C++ 14 or greater compliant compiler
