@@ -5,13 +5,13 @@ Generic:
 spack install compadre ^kokkos+{parallellism} ^kokkos-kernels
 ```
 
-where `{parallelism}` is replaced by `pthread`, `openmp`, or `cuda`.
+where `{parallelism}` is replaced by `threads`, `openmp`, or `cuda`.
 
 
 For mac with pthreads:
 
 ```
-spack install compadre ^kokkos+pthread ^kokkos-kernels
+spack install compadre ^kokkos+threads ^kokkos-kernels
 ```
 
 
@@ -26,7 +26,7 @@ If using Cuda in Kokkos, you'll also need to set the architecture as well as use
 
 
 ```
-spack install compadre%gcc@7.2.0 ^kokkos@master +cuda +cuda_lambda +wrapper cuda_arch=60 ^kokkos-kernels@master ^kokkos-nvcc-wrapper@master
+spack install compadre ^kokkos@master +cuda +cuda_constexpr +wrapper cuda_arch=75
 ```
 
 The `@master` in the last example indicates to spack that you want the versions of these packages from the `master` branch of their respective git repos.
