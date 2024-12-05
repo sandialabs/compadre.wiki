@@ -1,6 +1,19 @@
 # Changelog
 
 
+## Changes in version 1.6.0 (changes from 1.5.5)
+
+### Minimum requirements
+- C++ 17 or greater compliant compiler
+- Python >= 3.6 (if setting `Compadre_USE_PYTHON:BOOL=ON`)
+- Kokkos and Kokkos-Kernels >= 4.0
+- CMake >= 3.16
+
+### Updates
+- Updated vendored pybind11 to version 2.13.6
+- Updated vendored Kokkos and Kokkos-Kernels to version 4.4.01
+- pycompadre now supports numpy >= 2.0
+
 ## Changes in version 1.5.5 (changes from 1.5.0)
 
 ### Minimum requirements
