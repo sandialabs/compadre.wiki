@@ -10,6 +10,13 @@
 - CMake >= 3.16
 
 ### Updates
+- Added "CardinalCubicBSpline" as WeightingFunctionType::CardinalCubicBSpline
+- Various Kokkos fixes
+- Target sites had to have been previously set for setTangentBundle() to
+  work properly. Now, setTangentBundle() can be called prior to setting
+  target sites and a check will be made that the tangent plane array has
+  the proper size when generating GMLS coefficients.
+- Added a pycompadre test calling setting and getting of tangent directions
 - Updated vendored pybind11 to version 2.13.6
 - Updated vendored Kokkos and Kokkos-Kernels to version 4.4.01
 - pycompadre now supports numpy >= 2.0
