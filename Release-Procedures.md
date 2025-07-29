@@ -6,7 +6,7 @@ For Developers:
 - Go to "Code" on Github, then "Releases", then "Draft a New Release"
 - Under option to choose a tag, scroll to bottom and select "+Create a Tag"<br>
   after entering a new tag name
-- Download .zip using wget, rename to compadre-v1.x.x.zip
+- Download .zip using wget, rename to compadre-1.x.x.zip
 - Update release assets to Zenodo and then publish release on Zenodo
   - Make sure to click "Start Upload"
 - Run Github actions workflow to generate/upload documentation
