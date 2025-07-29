@@ -1,5 +1,17 @@
 # Changelog
 
+## Changes in version 1.6.2 (changes from 1.6.0)
+
+### Minimum requirements
+- C++ 17 or greater compliant compiler
+- Python >= 3.6 (if setting `Compadre_USE_PYTHON:BOOL=ON`)
+- Kokkos and Kokkos-Kernels >= 4.0
+- CMake >= 3.16
+
+### Updates
+- Added test for weighting function "CardinalCubicBSpline"
+- Added parameter for verifying enough neighbors are found for unisolvency
+  in KNN search that is set to true by default
 
 ## Changes in version 1.6.0 (changes from 1.5.5)
 
