@@ -20,3 +20,12 @@ For Developers:
   - Copy in DOI
   - Copy REPO link as zenodo link with “/record/“ in name
   - Mark language as English, C++, Python
+- Download .tar.gz of release from Github
+- Run shashum -a 256 on *.tar.gz file
+- Add version to both compadre and py-pycompadre recipe with commit msg:
+    Update compadre and py-pycompadre to v1.x.y
+    
+    * compadre: add version 1.x.y
+    * py-pycompadre: add version 1.x.y
+- Test the install
+- Push to spack
