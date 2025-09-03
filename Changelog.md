@@ -1,5 +1,10 @@
 # Changelog
 
+## Changes in version 1.6.3 (changes from 1.6.2)
+
+### Minimum requirements
+- Kokkos and Kokkos-Kernels >= 4.3.01
+
 ## Changes in version 1.6.2 (changes from 1.6.0)
 
 ### Minimum requirements
