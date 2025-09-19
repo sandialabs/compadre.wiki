@@ -18,7 +18,14 @@ or, if you wish to be more specific about which Python you are installing into,
 ```
 >> CMAKE_CONFIG_FILE=example_file.txt python3 -m pip install . -v
 ``` 
-Note: It is always possible to do `python setup.py install` but this really isn't recommended because it won't keep track of installed files, so uninstalling will have to be done manually by locating files and removing them.
+
+If you are installing with `pip install pycompadre` (getting the source code from pypi.org), then you can create a file `cmake_opts.txt` in your current working directory and then execute
+```
+CMAKE_CONFIG_FILE=`pwd`/cmake_opts.txt pip install pycompadre
+```
+The ``pwd`` is present in the command because an absolute path is required for `CMAKE_CONFIG_FILE`.
+
+Note: It is no longer recommended to do `python setup.py install`, as pycompadre has moved to a pyproject.toml style setup, with setup.py only remaining to provide functionality for configuring and building with CMake. Additionally, this also isn't recommended because it won't keep track of installed files, so uninstalling will have to be done manually by locating files and removing them.
 
 ## Building with CMake
 After following instructions for [building the Compadre Toolkit](https://github.com/sandialabs/compadre/wiki/Building-Compadre), we just modify the script used by one line:
