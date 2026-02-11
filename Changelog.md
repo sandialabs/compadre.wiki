@@ -1,5 +1,14 @@
 # Changelog
 
+
+## Changes in version 1.6.6 (changes from 1.6.3)
+
+Converted pycompadre install to use pyproject.toml file.
+
+### Minimum requirements
+- Python >= 3.10 (if setting `Compadre_USE_PYTHON:BOOL=ON`)
+- numpy >= 2.1 (if setting `Compadre_USE_PYTHON:BOOL=ON`)
+
 ## Changes in version 1.6.3 (changes from 1.6.2)
 
 ### Minimum requirements
