@@ -26,6 +26,7 @@
 - Updated use of scratch and unmanaged memory views to take advantage of newer Kokkos optimizations
 - Fixed use of Kokkos::AUTO instead of `-1` in team policies
 - Added check to ensure scratch size request is not too large on level 0
+- pycompadre configures with `--fresh` flag, cleaning up previous configurations (arrived in CMake 3.24)
 
 ## Changes in version 1.6.6 (changes from 1.6.3)
 
