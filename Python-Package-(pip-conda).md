@@ -1,7 +1,7 @@
 # pip
 A subset of Compadre Toolkit functionality is available as a Python module, hosted on [pypi](https://pypi.org/project/pycompadre/).
 
-Calling `pip install packagename` can result in one of two things. If a wheel exists (pre-built binary) and if it matches your platform and version of Python, it will be used. Otherwise, a wheel will be built (from source) and installed. We generally only create wheels for mac.
+Calling `pip install packagename` can result in one of two things. If a wheel exists (pre-built binary) and if it matches your platform and version of Python, it will be used. Otherwise, a wheel will be built (from source) and installed. We generally only create wheels for mac, and for the last several years we have not been creating wheels.
  
 ## mac
 
