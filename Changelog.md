@@ -5,13 +5,14 @@
 - Python >= 3.10 (if setting `Compadre_USE_PYTHON:BOOL=ON`)
 - numpy >= 2.1 (if setting `Compadre_USE_PYTHON:BOOL=ON`)
 - Kokkos and Kokkos-Kernels >= 4.5.1
-- Trilinos >= 16.1 (if setting `Trilinos_ROOT=[Trilinos/Path]`)
+- Trilinos >= 16.1 (ONLY required if setting `Trilinos_ROOT=[Trilinos/Path]`)
 - CMake >= 3.24
 
 ## Changes in version 1.7.0 (changes from 1.6.6)
 
 ### Minimum requirements
 - Kokkos and Kokkos-Kernels >= 4.5.1
+- Trilinos >= 16.1 (ONLY required if setting `Trilinos_ROOT=[Trilinos/Path]`)
 - CMake >= 3.24
 
 ## Updates
