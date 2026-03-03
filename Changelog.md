@@ -1,5 +1,30 @@
 # Changelog
 
+### Current Minimum Requirements
+- C++ 17 or greater compliant compiler
+- Python >= 3.10 (if setting `Compadre_USE_PYTHON:BOOL=ON`)
+- numpy >= 2.1 (if setting `Compadre_USE_PYTHON:BOOL=ON`)
+- Kokkos and Kokkos-Kernels >= 4.5.1
+- Trilinos >= 16.1 (if setting `Trilinos_ROOT=[Trilinos/Path]`)
+- CMake >= 3.24
+
+## Changes in version 1.7.0 (changes from 1.6.6)
+
+### Minimum requirements
+- Kokkos and Kokkos-Kernels >= 4.5.1
+- CMake >= 3.24
+
+## Updates
+- Replaced pycompadre backend pybind11 with nanobind
+- Refactored use of `Compadre_DEBUG` and `CMAKE_BUILD_TYPE`
+- Set default `CMAKE_BUILD_TYPE` to `RelWithDebInfo` and `Compadre_DEBUG` to `OFF`
+- Added pycompadre.DEBUG variable to indicate debug status
+- Compadre_Config.h and compiler and linker flag files now ship with pycompadre
+- `CMAKE_BUILD_TYPE=Release pip install pycompadre` can be given from command line to set build type {Release, Debug}
+- Changed CXX standard to 20 from 17
+- Updated use of scratch and unmanaged memory views to take advantage of newer Kokkos optimizations
+- Fixed use of Kokkos::AUTO instead of `-1` in team policies
+- Added check to ensure scratch size request is not too large on level 0
 
 ## Changes in version 1.6.6 (changes from 1.6.3)
 
