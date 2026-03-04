@@ -9,6 +9,7 @@ For Developers:
 - Download .zip using wget, rename to compadre-1.x.x.zip
 - Update release assets to Zenodo and then publish release on Zenodo
   - Make sure to click "Start Upload"
+  - For 'Version', enter 'v1.x.y' not 'Version v1.x.y'
 - Run Github actions workflow to generate/upload documentation
 - Run Github actions workflow to generate/upload sdist of pycompadre
 - Run Github actions workflow to generate/upload wheels of pycompadre
