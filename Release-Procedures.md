@@ -1,5 +1,5 @@
 For Developers:
-- Test on available computing resources
+- Test on available computing resources (GPU, linux, mac, and also Release, Debug, ExtremeDebug)
 - Create "New Version" on Zenodo.org, but do not publish
   - Update date, description, and version
 - Use DOI from Zenodo to update wiki and README.md
